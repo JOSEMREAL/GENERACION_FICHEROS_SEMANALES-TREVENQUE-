@@ -1,0 +1,5 @@
+23-02-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+24-02-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+25-02-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+26-02-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+27-02-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219

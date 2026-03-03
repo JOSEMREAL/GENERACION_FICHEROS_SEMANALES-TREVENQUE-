@@ -1,0 +1,1300 @@
+23-02-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+24-02-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+25-02-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+26-02-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+27-02-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+23-02-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+24-02-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+25-02-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+26-02-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+27-02-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+23-02-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+24-02-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+25-02-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+26-02-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+27-02-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+23-02-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+24-02-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+25-02-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+26-02-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+27-02-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+23-02-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+24-02-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+25-02-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+26-02-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+27-02-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+16-02-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+17-02-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+18-02-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+19-02-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+20-02-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+16-02-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+17-02-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+18-02-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+19-02-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+20-02-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+16-02-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+17-02-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+18-02-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+19-02-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+20-02-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+16-02-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+17-02-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+18-02-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+19-02-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+20-02-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+16-02-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+17-02-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+18-02-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+19-02-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+20-02-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+09-02-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+10-02-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+11-02-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+12-02-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+13-02-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+09-02-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+10-02-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+11-02-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+12-02-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+13-02-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+09-02-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+10-02-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+11-02-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+12-02-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+13-02-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+09-02-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+10-02-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+11-02-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+12-02-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+13-02-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+09-02-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+10-02-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+11-02-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+12-02-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+13-02-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+02-02-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+03-02-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+04-02-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+05-02-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+06-02-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+02-02-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+03-02-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+04-02-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+05-02-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+06-02-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+02-02-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+03-02-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+04-02-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+05-02-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+06-02-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+02-02-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+03-02-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+04-02-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+05-02-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+06-02-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+02-02-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+03-02-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+04-02-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+05-02-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+06-02-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+26-01-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+27-01-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+28-01-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+29-01-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+30-01-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+26-01-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+27-01-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+28-01-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+29-01-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+30-01-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+26-01-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+27-01-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+28-01-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+29-01-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+30-01-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+26-01-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+27-01-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+28-01-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+29-01-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+30-01-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+26-01-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+27-01-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+28-01-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+29-01-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+30-01-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+19-01-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+20-01-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+21-01-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+22-01-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+23-01-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+19-01-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+20-01-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+21-01-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+22-01-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+23-01-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+19-01-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+20-01-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+21-01-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+22-01-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+23-01-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+19-01-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+20-01-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+21-01-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+22-01-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+23-01-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+19-01-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+20-01-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+21-01-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+22-01-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+23-01-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+12-01-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+13-01-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+14-01-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+15-01-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+16-01-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+12-01-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+13-01-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+14-01-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+15-01-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+16-01-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+12-01-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+13-01-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+14-01-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+15-01-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+16-01-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+12-01-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+13-01-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+14-01-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+15-01-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+16-01-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+12-01-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+13-01-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+14-01-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+15-01-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+16-01-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+05-01-2026 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+06-01-2026 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+07-01-2026 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+08-01-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+09-01-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+05-01-2026 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+06-01-2026 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+07-01-2026 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+08-01-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+09-01-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+05-01-2026 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+06-01-2026 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+07-01-2026 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+08-01-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+09-01-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+05-01-2026 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+06-01-2026 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+07-01-2026 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+08-01-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+09-01-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+05-01-2026 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+06-01-2026 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+07-01-2026 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+08-01-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+09-01-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+29-12-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+30-12-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+31-12-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+01-01-2026 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+02-01-2026 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+29-12-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+30-12-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+31-12-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+01-01-2026 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+02-01-2026 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+29-12-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+30-12-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+31-12-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+01-01-2026 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+02-01-2026 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+29-12-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+30-12-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+31-12-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+01-01-2026 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+02-01-2026 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+29-12-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+30-12-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+31-12-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+01-01-2026 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+02-01-2026 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+22-12-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+23-12-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+24-12-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+25-12-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+26-12-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+22-12-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+23-12-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+24-12-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+25-12-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+26-12-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+22-12-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+23-12-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+24-12-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+25-12-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+26-12-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+22-12-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+23-12-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+24-12-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+25-12-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+26-12-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+22-12-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+23-12-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+24-12-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+25-12-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+26-12-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+15-12-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+16-12-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+17-12-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+18-12-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+19-12-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+15-12-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+16-12-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+17-12-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+18-12-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+19-12-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+15-12-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+16-12-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+17-12-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+18-12-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+19-12-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+15-12-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+16-12-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+17-12-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+18-12-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+19-12-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+15-12-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+16-12-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+17-12-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+18-12-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+19-12-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+08-12-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+09-12-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+10-12-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+11-12-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+12-12-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+08-12-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+09-12-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+10-12-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+11-12-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+12-12-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+08-12-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+09-12-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+10-12-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+11-12-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+12-12-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+08-12-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+09-12-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+10-12-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+11-12-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+12-12-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+08-12-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+09-12-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+10-12-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+11-12-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+12-12-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+01-12-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+02-12-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+03-12-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+04-12-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+05-12-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+01-12-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+02-12-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+03-12-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+04-12-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+05-12-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+01-12-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+02-12-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+03-12-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+04-12-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+05-12-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+01-12-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+02-12-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+03-12-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+04-12-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+05-12-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+01-12-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+02-12-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+03-12-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+04-12-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+05-12-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+24-11-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+25-11-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+26-11-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+27-11-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+28-11-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+24-11-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+25-11-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+26-11-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+27-11-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+28-11-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+24-11-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+25-11-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+26-11-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+27-11-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+28-11-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+24-11-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+25-11-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+26-11-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+27-11-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+28-11-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+24-11-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+25-11-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+26-11-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+27-11-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+28-11-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+17-11-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+18-11-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+19-11-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+20-11-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+21-11-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+17-11-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+18-11-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+19-11-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+20-11-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+21-11-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+17-11-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+18-11-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+19-11-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+20-11-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+21-11-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+17-11-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+18-11-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+19-11-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+20-11-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+21-11-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+17-11-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+18-11-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+19-11-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+20-11-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+21-11-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+10-11-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+11-11-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+12-11-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+13-11-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+14-11-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+10-11-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+11-11-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+12-11-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+13-11-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+14-11-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+10-11-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+11-11-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+12-11-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+13-11-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+14-11-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+10-11-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+11-11-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+12-11-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+13-11-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+14-11-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+10-11-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+11-11-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+12-11-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+13-11-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+14-11-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+03-11-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+04-11-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+05-11-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+06-11-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+07-11-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+03-11-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+04-11-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+05-11-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+06-11-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+07-11-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+03-11-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+04-11-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+05-11-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+06-11-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+07-11-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+03-11-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+04-11-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+05-11-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+06-11-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+07-11-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+03-11-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+04-11-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+05-11-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+06-11-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+07-11-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+27-10-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+28-10-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+29-10-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+30-10-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+31-10-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+27-10-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+28-10-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+29-10-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+30-10-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+31-10-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+27-10-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+28-10-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+29-10-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+30-10-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+31-10-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+27-10-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+28-10-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+29-10-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+30-10-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+31-10-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+27-10-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+28-10-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+29-10-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+30-10-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+31-10-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+20-10-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+21-10-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+22-10-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+23-10-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+24-10-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+20-10-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+21-10-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+22-10-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+23-10-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+24-10-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+20-10-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+21-10-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+22-10-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+23-10-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+24-10-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+20-10-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+21-10-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+22-10-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+23-10-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+24-10-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+20-10-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+21-10-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+22-10-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+23-10-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+24-10-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+13-10-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+14-10-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+15-10-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+16-10-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+17-10-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+13-10-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+14-10-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+15-10-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+16-10-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+17-10-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+13-10-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+14-10-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+15-10-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+16-10-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+17-10-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+13-10-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+14-10-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+15-10-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+16-10-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+17-10-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+13-10-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+14-10-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+15-10-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+16-10-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+17-10-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+06-10-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+07-10-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+08-10-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+09-10-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+10-10-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+06-10-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+07-10-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+08-10-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+09-10-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+10-10-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+06-10-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+07-10-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+08-10-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+09-10-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+10-10-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+06-10-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+07-10-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+08-10-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+09-10-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+10-10-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+06-10-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+07-10-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+08-10-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+09-10-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+10-10-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+29-09-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+30-09-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+01-10-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+02-10-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+03-10-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+29-09-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+30-09-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+01-10-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+02-10-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+03-10-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+29-09-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+30-09-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+01-10-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+02-10-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+03-10-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+29-09-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+30-09-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+01-10-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+02-10-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+03-10-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+29-09-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+30-09-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+01-10-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+02-10-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+03-10-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+22-09-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+23-09-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+24-09-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+25-09-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+26-09-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+22-09-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+23-09-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+24-09-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+25-09-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+26-09-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+22-09-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+23-09-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+24-09-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+25-09-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+26-09-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+22-09-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+23-09-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+24-09-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+25-09-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+26-09-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+22-09-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+23-09-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+24-09-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+25-09-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+26-09-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+15-09-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+16-09-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+17-09-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+18-09-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+19-09-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+15-09-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+16-09-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+17-09-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+18-09-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+19-09-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+15-09-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+16-09-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+17-09-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+18-09-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+19-09-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+15-09-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+16-09-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+17-09-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+18-09-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+19-09-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+15-09-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+16-09-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+17-09-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+18-09-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+19-09-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+08-09-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+09-09-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+10-09-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+11-09-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+12-09-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+08-09-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+09-09-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+10-09-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+11-09-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+12-09-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+08-09-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+09-09-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+10-09-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+11-09-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+12-09-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+08-09-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+09-09-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+10-09-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+11-09-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+12-09-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+08-09-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+09-09-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+10-09-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+11-09-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+12-09-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+01-09-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+02-09-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+03-09-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+04-09-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+05-09-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+01-09-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+02-09-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+03-09-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+04-09-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+05-09-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+01-09-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+02-09-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+03-09-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+04-09-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+05-09-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+01-09-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+02-09-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+03-09-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+04-09-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+05-09-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+01-09-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+02-09-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+03-09-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+04-09-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+05-09-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+25-08-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+26-08-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+27-08-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+28-08-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+29-08-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+25-08-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+26-08-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+27-08-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+28-08-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+29-08-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+25-08-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+26-08-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+27-08-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+28-08-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+29-08-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+25-08-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+26-08-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+27-08-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+28-08-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+29-08-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+25-08-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+26-08-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+27-08-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+28-08-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+29-08-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+18-08-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+19-08-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+20-08-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+21-08-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+22-08-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+18-08-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+19-08-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+20-08-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+21-08-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+22-08-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+18-08-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+19-08-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+20-08-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+21-08-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+22-08-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+18-08-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+19-08-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+20-08-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+21-08-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+22-08-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+18-08-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+19-08-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+20-08-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+21-08-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+22-08-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+11-08-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+12-08-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+13-08-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+14-08-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+15-08-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+11-08-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+12-08-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+13-08-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+14-08-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+15-08-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+11-08-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+12-08-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+13-08-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+14-08-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+15-08-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+11-08-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+12-08-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+13-08-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+14-08-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+15-08-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+11-08-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+12-08-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+13-08-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+14-08-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+15-08-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+04-08-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+05-08-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+06-08-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+07-08-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+08-08-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+04-08-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+05-08-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+06-08-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+07-08-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+08-08-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+04-08-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+05-08-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+06-08-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+07-08-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+08-08-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+04-08-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+05-08-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+06-08-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+07-08-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+08-08-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+04-08-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+05-08-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+06-08-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+07-08-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+08-08-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+28-07-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+29-07-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+30-07-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+31-07-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+01-08-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+28-07-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+29-07-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+30-07-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+31-07-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+01-08-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+28-07-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+29-07-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+30-07-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+31-07-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+01-08-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+28-07-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+29-07-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+30-07-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+31-07-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+01-08-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+28-07-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+29-07-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+30-07-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+31-07-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+01-08-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+21-07-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+22-07-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+23-07-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+24-07-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+25-07-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+21-07-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+22-07-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+23-07-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+24-07-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+25-07-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+21-07-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+22-07-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+23-07-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+24-07-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+25-07-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+21-07-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+22-07-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+23-07-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+24-07-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+25-07-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+21-07-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+22-07-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+23-07-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+24-07-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+25-07-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+14-07-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+15-07-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+16-07-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+17-07-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+18-07-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+14-07-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+15-07-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+16-07-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+17-07-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+18-07-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+14-07-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+15-07-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+16-07-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+17-07-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+18-07-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+14-07-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+15-07-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+16-07-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+17-07-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+18-07-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+14-07-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+15-07-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+16-07-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+17-07-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+18-07-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+07-07-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+08-07-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+09-07-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+10-07-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+11-07-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+07-07-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+08-07-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+09-07-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+10-07-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+11-07-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+07-07-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+08-07-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+09-07-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+10-07-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+11-07-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+07-07-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+08-07-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+09-07-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+10-07-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+11-07-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+07-07-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+08-07-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+09-07-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+10-07-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+11-07-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+30-06-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+01-07-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+02-07-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+03-07-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+04-07-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+30-06-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+01-07-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+02-07-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+03-07-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+04-07-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+30-06-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+01-07-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+02-07-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+03-07-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+04-07-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+30-06-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+01-07-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+02-07-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+03-07-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+04-07-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+30-06-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+01-07-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+02-07-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+03-07-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+04-07-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+23-06-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+24-06-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+25-06-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+26-06-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+27-06-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+23-06-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+24-06-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+25-06-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+26-06-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+27-06-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+23-06-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+24-06-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+25-06-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+26-06-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+27-06-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+23-06-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+24-06-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+25-06-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+26-06-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+27-06-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+23-06-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+24-06-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+25-06-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+26-06-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+27-06-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+16-06-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+17-06-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+18-06-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+19-06-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+20-06-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+16-06-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+17-06-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+18-06-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+19-06-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+20-06-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+16-06-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+17-06-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+18-06-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+19-06-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+20-06-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+16-06-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+17-06-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+18-06-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+19-06-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+20-06-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+16-06-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+17-06-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+18-06-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+19-06-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+20-06-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+09-06-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+10-06-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+11-06-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+12-06-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+13-06-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+09-06-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+10-06-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+11-06-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+12-06-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+13-06-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+09-06-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+10-06-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+11-06-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+12-06-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+13-06-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+09-06-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+10-06-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+11-06-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+12-06-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+13-06-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+09-06-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+10-06-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+11-06-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+12-06-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+13-06-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+02-06-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+03-06-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+04-06-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+05-06-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+06-06-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+02-06-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+03-06-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+04-06-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+05-06-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+06-06-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+02-06-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+03-06-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+04-06-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+05-06-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+06-06-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+02-06-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+03-06-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+04-06-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+05-06-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+06-06-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+02-06-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+03-06-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+04-06-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+05-06-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+06-06-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+26-05-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+27-05-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+28-05-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+29-05-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+30-05-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+26-05-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+27-05-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+28-05-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+29-05-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+30-05-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+26-05-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+27-05-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+28-05-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+29-05-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+30-05-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+26-05-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+27-05-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+28-05-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+29-05-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+30-05-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+26-05-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+27-05-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+28-05-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+29-05-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+30-05-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+19-05-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+20-05-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+21-05-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+22-05-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+23-05-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+19-05-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+20-05-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+21-05-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+22-05-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+23-05-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+19-05-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+20-05-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+21-05-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+22-05-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+23-05-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+19-05-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+20-05-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+21-05-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+22-05-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+23-05-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+19-05-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+20-05-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+21-05-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+22-05-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+23-05-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+12-05-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+13-05-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+14-05-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+15-05-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+16-05-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+12-05-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+13-05-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+14-05-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+15-05-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+16-05-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+12-05-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+13-05-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+14-05-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+15-05-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+16-05-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+12-05-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+13-05-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+14-05-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+15-05-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+16-05-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+12-05-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+13-05-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+14-05-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+15-05-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+16-05-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+05-05-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+06-05-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+07-05-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+08-05-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+09-05-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+05-05-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+06-05-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+07-05-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 4 | 49.99
+08-05-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+09-05-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+05-05-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+06-05-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+07-05-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+08-05-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+09-05-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+05-05-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+06-05-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+07-05-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+08-05-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+09-05-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+05-05-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+06-05-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+07-05-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+08-05-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+09-05-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+28-04-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+29-04-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+30-04-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+01-05-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+02-05-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+28-04-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+29-04-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+30-04-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+01-05-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+02-05-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+28-04-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+29-04-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+30-04-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+01-05-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+02-05-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+28-04-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+29-04-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+30-04-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+01-05-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+02-05-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+28-04-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+29-04-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+30-04-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 11 | 49.99
+01-05-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+02-05-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+21-04-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+22-04-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+23-04-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+24-04-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+25-04-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+21-04-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+22-04-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+23-04-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+24-04-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+25-04-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+21-04-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+22-04-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+23-04-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+24-04-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+25-04-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 3 | 219
+21-04-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+22-04-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+23-04-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+24-04-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+25-04-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+21-04-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+22-04-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+23-04-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+24-04-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+25-04-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+14-04-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+15-04-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+16-04-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+17-04-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+18-04-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 11 | 219
+14-04-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 13 | 189.90
+15-04-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+16-04-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+17-04-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+18-04-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+14-04-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+15-04-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+16-04-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+17-04-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+18-04-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+14-04-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+15-04-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+16-04-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+17-04-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 7 | 59.90
+18-04-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+14-04-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+15-04-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+16-04-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+17-04-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+18-04-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+07-04-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+08-04-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 14 | 329
+09-04-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+10-04-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+11-04-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+07-04-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+08-04-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+09-04-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+10-04-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+11-04-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+07-04-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+08-04-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+09-04-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 2 | 49.99
+10-04-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+11-04-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+07-04-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+08-04-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+09-04-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+10-04-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+11-04-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
+07-04-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+08-04-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 15 | 329
+09-04-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+10-04-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+11-04-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+31-03-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+01-04-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 11 | 329
+02-04-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 15 | 49.99
+03-04-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 3 | 59.90
+04-04-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+31-03-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 1 | 189.90
+01-04-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+02-04-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+03-04-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 1 | 59.90
+04-04-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 15 | 219
+31-03-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+01-04-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+02-04-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+03-04-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+04-04-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+31-03-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+01-04-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 12 | 329
+02-04-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+03-04-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+04-04-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+31-03-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 7 | 189.90
+01-04-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+02-04-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 10 | 49.99
+03-04-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+04-04-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+24-03-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+25-03-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+26-03-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 1 | 49.99
+27-03-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+28-03-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+24-03-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 2 | 189.90
+25-03-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 3 | 329
+26-03-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+27-03-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 13 | 59.90
+28-03-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+24-03-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+25-03-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 4 | 329
+26-03-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+27-03-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+28-03-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+24-03-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 10 | 189.90
+25-03-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+26-03-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 5 | 49.99
+27-03-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+28-03-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+24-03-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 12 | 189.90
+25-03-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+26-03-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 7 | 49.99
+27-03-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+28-03-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 1 | 219
+17-03-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+18-03-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+19-03-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 13 | 49.99
+20-03-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 11 | 59.90
+21-03-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 14 | 219
+17-03-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+18-03-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+19-03-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+20-03-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+21-03-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+17-03-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 11 | 189.90
+18-03-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 8 | 329
+19-03-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+20-03-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+21-03-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 9 | 219
+17-03-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+18-03-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 10 | 329
+19-03-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 6 | 49.99
+20-03-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+21-03-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 5 | 219
+17-03-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+18-03-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 1 | 329
+19-03-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+20-03-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 14 | 59.90
+21-03-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+10-03-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 3 | 189.90
+11-03-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 9 | 329
+12-03-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+13-03-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 2 | 59.90
+14-03-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+10-03-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 9 | 189.90
+11-03-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+12-03-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+13-03-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 4 | 59.90
+14-03-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 2 | 219
+10-03-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+11-03-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+12-03-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 8 | 49.99
+13-03-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 15 | 59.90
+14-03-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 13 | 219
+10-03-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 8 | 189.90
+11-03-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 7 | 329
+12-03-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+13-03-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 5 | 59.90
+14-03-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 10 | 219
+10-03-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 4 | 189.90
+11-03-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 6 | 329
+12-03-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 14 | 49.99
+13-03-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 8 | 59.90
+14-03-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 4 | 219
+03-03-2025 | empresa_04 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 15 | 189.90
+04-03-2025 | empresa_04 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 2 | 329
+05-03-2025 | empresa_04 | 8434567890123 | Sony | WH-CH520 | Auriculares | 9 | 49.99
+06-03-2025 | empresa_04 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+07-03-2025 | empresa_04 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+03-03-2025 | empresa_03 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 5 | 189.90
+04-03-2025 | empresa_03 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+05-03-2025 | empresa_03 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+06-03-2025 | empresa_03 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 9 | 59.90
+07-03-2025 | empresa_03 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 6 | 219
+03-03-2025 | empresa_02 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+04-03-2025 | empresa_02 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 5 | 329
+05-03-2025 | empresa_02 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+06-03-2025 | empresa_02 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 6 | 59.90
+07-03-2025 | empresa_02 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 12 | 219
+03-03-2025 | empresa_05 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 14 | 189.90
+04-03-2025 | empresa_05 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+05-03-2025 | empresa_05 | 8434567890123 | Sony | WH-CH520 | Auriculares | 12 | 49.99
+06-03-2025 | empresa_05 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 12 | 59.90
+07-03-2025 | empresa_05 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 7 | 219
+03-03-2025 | empresa_01 | 8412345678901 | Samsung | Galaxy A14 | Smartphones | 6 | 189.90
+04-03-2025 | empresa_01 | 8423456789012 | LG | UltraWash 8kg | Lavadoras | 13 | 329
+05-03-2025 | empresa_01 | 8434567890123 | Sony | WH-CH520 | Auriculares | 3 | 49.99
+06-03-2025 | empresa_01 | 8445678901234 | HP | DeskJet 2720e | Impresoras | 10 | 59.90
+07-03-2025 | empresa_01 | 8456789012345 | Xiaomi | Redmi Note 13 | Smartphones | 8 | 219
